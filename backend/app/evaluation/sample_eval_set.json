@@ -1,0 +1,12 @@
+[
+  {
+    "query": "What dataset was used for training?",
+    "doc_ids": null,
+    "gold_relevant_chunk_ids": []
+  },
+  {
+    "query": "What are the main limitations discussed?",
+    "doc_ids": null,
+    "gold_relevant_chunk_ids": []
+  }
+]

@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+::selection {
+  background-color: rgba(62, 207, 142, 0.25);
+}
+
+/* subtle scrollbar for the dark canvas */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #3a4356; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #48546a; }
+
+.prose-source :where(h1, h2, h3) {
+  font-family: 'Newsreader', Georgia, serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
